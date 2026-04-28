@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-lyx-stuff",
+	"name": "LyX Math Shortcuts",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "LyX-style math editing keybindings for LaTeX in Obsidian.",
+	"author": "Maor Kertsman",
+	"isDesktopOnly": true
+}
